@@ -28,3 +28,4 @@ Este proyecto simula la construcción de un \*\*Single Source of Truth (SSOT)\*\
 
 3\. Ejecuta el SQL en `sql/athena\_reconciliation.sql` para generar la vista de auditoría.
 
+![Dashboard Preview](docs/screenshot_dashboard_looker_studio.png)
