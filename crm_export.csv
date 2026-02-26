@@ -1,0 +1,101 @@
+opp_id,customer_id,customer_name,plan_type,contract_mrr,start_date,status
+OPP-2000,CUST-1000,"Smith, Nguyen and Garcia",Basic,50,2025-04-24,Closed Won
+OPP-2001,CUST-1001,Whitney Ltd,Basic,50,2025-10-20,Closed Won
+OPP-2002,CUST-1002,"Jones, King and Heath",Enterprise,500,2025-10-31,Closed Won
+OPP-2003,CUST-1003,Walker-Chambers,Basic,50,2025-10-20,Closed Won
+OPP-2004,CUST-1004,"Ayala, Knapp and Barker",Pro,150,2025-05-02,Closed Won
+OPP-2005,CUST-1005,Cannon-Williams,Basic,50,2025-09-12,Closed Won
+OPP-2006,CUST-1006,"Walker, Chan and Stevenson",Pro,150,2025-03-19,Closed Won
+OPP-2007,CUST-1007,Mayer-Evans,Pro,150,2025-04-09,Closed Won
+OPP-2008,CUST-1008,Lawson and Sons,Pro,150,2025-10-31,Closed Won
+OPP-2009,CUST-1009,Camacho-Turner,Enterprise,500,2025-05-05,Closed Won
+OPP-2010,CUST-1010,Faulkner-Perez,Pro,150,2025-09-21,Closed Won
+OPP-2011,CUST-1011,Brown and Sons,Enterprise,500,2025-06-28,Closed Won
+OPP-2012,CUST-1012,Hanson-Brown,Pro,150,2025-04-21,Closed Won
+OPP-2013,CUST-1013,"Williams, Davis and Thomas",Basic,50,2025-03-16,Closed Won
+OPP-2014,CUST-1014,Mason LLC,Pro,150,2025-04-22,Closed Won
+OPP-2015,CUST-1015,Tapia Inc,Pro,150,2025-04-09,Closed Won
+OPP-2016,CUST-1016,"Morales, Stephenson and Boyd",Pro,150,2025-10-22,Closed Won
+OPP-2017,CUST-1017,"Black, Cook and Moore",Enterprise,500,2025-11-15,Closed Won
+OPP-2018,CUST-1018,Walker-Johnson,Pro,150,2025-06-19,Closed Won
+OPP-2019,CUST-1019,"Powell, Brown and Rios",Basic,50,2025-10-23,Closed Won
+OPP-2020,CUST-1020,"Wheeler, Romero and Guzman",Basic,50,2025-09-03,Closed Won
+OPP-2021,CUST-1021,Reyes-Strong,Pro,150,2025-11-06,Closed Won
+OPP-2022,CUST-1022,"Stevens, Yu and Reyes",Basic,50,2025-08-30,Closed Won
+OPP-2023,CUST-1023,"Harris, Galloway and Torres",Basic,50,2025-04-01,Closed Won
+OPP-2024,CUST-1024,Murphy LLC,Enterprise,500,2025-08-31,Closed Won
+OPP-2025,CUST-1025,Mercer Group,Basic,50,2025-06-04,Closed Won
+OPP-2026,CUST-1026,"Taylor, Rush and Hall",Enterprise,500,2025-09-21,Closed Won
+OPP-2027,CUST-1027,"Harris, Pratt and Wheeler",Basic,50,2025-08-09,Closed Won
+OPP-2028,CUST-1028,Moran-Rice,Pro,150,2025-07-14,Closed Won
+OPP-2029,CUST-1029,"Tucker, Duke and Thomas",Enterprise,500,2025-11-02,Closed Won
+OPP-2030,CUST-1030,Kelley Ltd,Enterprise,500,2025-06-13,Closed Won
+OPP-2031,CUST-1031,"Brennan, Oconnor and Evans",Enterprise,500,2026-01-29,Closed Won
+OPP-2032,CUST-1032,Howard-Wood,Pro,150,2025-12-18,Closed Won
+OPP-2033,CUST-1033,"Turner, Howard and Stevenson",Enterprise,500,2025-12-31,Closed Won
+OPP-2034,CUST-1034,Freeman PLC,Enterprise,500,2026-01-20,Closed Won
+OPP-2035,CUST-1035,"Wood, Thompson and Watson",Pro,150,2025-06-30,Closed Won
+OPP-2036,CUST-1036,"Becker, Wilson and Lowe",Enterprise,500,2025-06-23,Closed Won
+OPP-2037,CUST-1037,Edwards-Horton,Basic,50,2025-10-04,Closed Won
+OPP-2038,CUST-1038,Davis-Alexander,Pro,150,2025-09-22,Closed Won
+OPP-2039,CUST-1039,Guerrero LLC,Pro,150,2025-11-11,Closed Won
+OPP-2040,CUST-1040,Patterson-Robinson,Enterprise,500,2025-05-06,Closed Won
+OPP-2041,CUST-1041,Burgess and Sons,Pro,150,2025-06-19,Closed Won
+OPP-2042,CUST-1042,Ramsey-Barton,Enterprise,500,2025-12-06,Closed Won
+OPP-2043,CUST-1043,George Ltd,Enterprise,500,2025-12-22,Closed Won
+OPP-2044,CUST-1044,Knight-Richardson,Basic,50,2026-01-27,Closed Won
+OPP-2045,CUST-1045,"Woods, Underwood and Simmons",Basic,50,2026-01-05,Closed Won
+OPP-2046,CUST-1046,Smith-Martin,Enterprise,500,2025-09-13,Closed Won
+OPP-2047,CUST-1047,"Stone, Pham and Zimmerman",Enterprise,500,2025-09-27,Closed Won
+OPP-2048,CUST-1048,Allison-Lambert,Pro,150,2025-11-27,Closed Won
+OPP-2049,CUST-1049,"Curtis, Roberts and Warren",Basic,50,2025-08-23,Closed Won
+OPP-2050,CUST-1050,"Scott, Johnson and Bell",Enterprise,500,2025-10-07,Closed Won
+OPP-2051,CUST-1051,Bowman Inc,Basic,50,2025-12-07,Closed Won
+OPP-2052,CUST-1052,"Price, Hurst and Bass",Basic,50,2025-05-04,Closed Won
+OPP-2053,CUST-1053,"Nguyen, Guzman and Mccarthy",Basic,50,2025-08-15,Closed Won
+OPP-2054,CUST-1054,Mercado-Sanders,Basic,50,2025-04-15,Closed Won
+OPP-2055,CUST-1055,Bell-Hill,Pro,150,2026-01-30,Closed Won
+OPP-2056,CUST-1056,Johns-Floyd,Enterprise,500,2025-05-03,Closed Won
+OPP-2057,CUST-1057,"Brown, Ruiz and Jones",Basic,50,2025-10-16,Closed Won
+OPP-2058,CUST-1058,Anderson Ltd,Basic,50,2025-08-19,Closed Won
+OPP-2059,CUST-1059,Porter Group,Enterprise,500,2026-02-24,Closed Won
+OPP-2060,CUST-1060,"Ross, Allen and Wade",Basic,50,2025-03-19,Closed Won
+OPP-2061,CUST-1061,"Santos, Jones and Lindsey",Enterprise,500,2025-04-25,Closed Won
+OPP-2062,CUST-1062,Smith-Martin,Basic,50,2025-04-08,Closed Won
+OPP-2063,CUST-1063,Brooks Ltd,Pro,150,2025-10-08,Closed Won
+OPP-2064,CUST-1064,Holloway-Perez,Enterprise,500,2025-06-02,Closed Won
+OPP-2065,CUST-1065,Miller-Gonzales,Basic,50,2025-03-17,Closed Won
+OPP-2066,CUST-1066,"Rojas, Medina and Sheppard",Enterprise,500,2026-02-24,Closed Won
+OPP-2067,CUST-1067,"Fisher, Stewart and Ward",Enterprise,500,2026-01-03,Closed Won
+OPP-2068,CUST-1068,Walton-Walker,Basic,50,2025-11-29,Closed Won
+OPP-2069,CUST-1069,"Mooney, Williams and Mcintosh",Basic,50,2025-03-17,Closed Won
+OPP-2070,CUST-1070,"Ramirez, Baldwin and Johnson",Basic,50,2025-07-05,Closed Won
+OPP-2071,CUST-1071,Daniels Inc,Pro,150,2025-09-22,Closed Won
+OPP-2072,CUST-1072,Hernandez-Chavez,Pro,150,2025-06-21,Closed Won
+OPP-2073,CUST-1073,Pacheco Group,Basic,50,2026-01-23,Closed Won
+OPP-2074,CUST-1074,Butler-Martinez,Pro,150,2025-09-07,Closed Won
+OPP-2075,CUST-1075,Alvarez Ltd,Basic,50,2025-04-21,Closed Won
+OPP-2076,CUST-1076,"Mason, Romero and Oconnor",Enterprise,500,2025-12-06,Closed Won
+OPP-2077,CUST-1077,Martin Group,Pro,150,2025-11-07,Closed Won
+OPP-2078,CUST-1078,"Carson, Elliott and Baker",Pro,150,2025-05-23,Closed Won
+OPP-2079,CUST-1079,Cox-Thomas,Basic,50,2025-11-18,Closed Won
+OPP-2080,CUST-1080,Lee-Richardson,Pro,150,2025-03-25,Closed Won
+OPP-2081,CUST-1081,Klein-Sexton,Basic,50,2026-02-17,Closed Won
+OPP-2082,CUST-1082,Torres Group,Basic,50,2025-04-12,Closed Won
+OPP-2083,CUST-1083,Gibson Ltd,Pro,150,2026-01-22,Closed Won
+OPP-2084,CUST-1084,"Norris, Rice and Wood",Enterprise,500,2025-04-19,Closed Won
+OPP-2085,CUST-1085,Thomas Inc,Basic,50,2025-07-11,Closed Won
+OPP-2086,CUST-1086,"Hines, Bennett and Burgess",Basic,50,2025-04-05,Closed Won
+OPP-2087,CUST-1087,Young Inc,Basic,50,2025-06-30,Closed Won
+OPP-2088,CUST-1088,"Powell, Morrison and Watkins",Basic,50,2025-08-15,Closed Won
+OPP-2089,CUST-1089,Frazier-Tran,Pro,150,2025-03-23,Closed Won
+OPP-2090,CUST-1090,"Villarreal, Noble and Friedman",Pro,150,2025-11-09,Closed Won
+OPP-2091,CUST-1091,Owens Group,Enterprise,500,2025-06-23,Closed Won
+OPP-2092,CUST-1092,Watson-Smith,Enterprise,500,2025-09-23,Closed Won
+OPP-2093,CUST-1093,Sanders Group,Enterprise,500,2025-12-18,Closed Won
+OPP-2094,CUST-1094,Moore-Moore,Pro,150,2025-12-14,Closed Won
+OPP-2095,CUST-1095,Cook Group,Pro,150,2025-07-02,Closed Won
+OPP-2096,CUST-1096,Mercado-Neal,Enterprise,500,2025-03-03,Closed Won
+OPP-2097,CUST-1097,Vance-Michael,Enterprise,500,2025-10-18,Closed Won
+OPP-2098,CUST-1098,Waters Ltd,Pro,150,2025-12-24,Closed Won
+OPP-2099,CUST-1099,"Phillips, Reese and Green",Pro,150,2025-09-17,Closed Won

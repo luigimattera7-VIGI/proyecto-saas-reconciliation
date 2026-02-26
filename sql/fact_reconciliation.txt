@@ -1,0 +1,14 @@
+CREATE TABLE fact_reconciliation AS
+SELECT 
+    c.customer_name,
+    c.plan_type,
+    c.contract_mrr AS monto_esperado,
+    e.amount_paid AS monto_real,
+    (e.amount_paid - c.contract_mrr) AS discrepancia,
+    CASE 
+        WHEN e.amount_paid IS NULL THEN 'Pendiente de Facturar'
+        WHEN ABS(e.amount_paid - c.contract_mrr) > 0.01 THEN 'Error de Monto'
+        ELSE 'OK'
+    END AS estado_reconciliacion
+FROM crm c
+LEFT JOIN erp e ON c.opp_id = e.opp_id;
